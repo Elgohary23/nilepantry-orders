@@ -1,6 +1,6 @@
 # NilePantry Orders (Sprint 1: Networks & Web)
 
-**Live Order-Status Page (GitHub Pages):** https://<YOUR-USERNAME>.github.io/nilepantry-orders/web/order-status/
+**Live Order-Status Page (GitHub Pages):** https://elgohary23.github.io/nilepantry-orders/web/order-status/
 
 This repository documents how customers reach NilePantry, captures and analyzes network traffic (`nslookup`, `curl`, Wireshark, Postman), and provides a responsive, accessible static order-status page.
 
