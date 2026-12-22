@@ -1,0 +1,14 @@
+Server:  UnKnown
+Address:  192.168.43.1
+
+Name:    jsonplaceholder.typicode.com
+Addresses:  104.21.59.19
+	  172.67.167.151
+
+Server:  UnKnown
+Address:  192.168.43.1
+
+Name:    jsonplaceholder.typicode.com
+Addresses:  2606:4700:3033::6815:3b13
+	  2606:4700:3037::ac43:a797
+

@@ -1,0 +1,18 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary & backup files
+*.tmp
+*.bak
+*.log
+
+# Starter zip or raw unedited captures (optional, keep if not part of submission tree)
+FS-S1_starter_files.zip

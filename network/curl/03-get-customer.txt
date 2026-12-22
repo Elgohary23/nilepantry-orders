@@ -1,0 +1,13 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host jsonplaceholder.typicode.com:443 was resolved.
+* IPv6: 2606:4700:3037::ac43:a797, 2606:4700:3033::6815:3b13
+* IPv4: 172.67.167.151, 104.21.59.19
+*   Trying [2606:4700:3037::ac43:a797]:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* Recv failure: Connection was reset
+* schannel: failed to receive handshake, SSL/TLS connection failed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+* closing connection #0
+curl: (35) Recv failure: Connection was reset
